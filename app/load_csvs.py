@@ -29,7 +29,7 @@ def load_business_hours(csv_path=None):
     df = pd.read_csv(csv_path)
     db = SessionLocal()
     for _, r in df.iterrows():
-        # Expect start_time_local & end_time_local string like "09:00:00"
+        
         bh = BusinessHours(
             store_id=str(r['store_id']),
             day_of_week=int(r['dayOfWeek']),
